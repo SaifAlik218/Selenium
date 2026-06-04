@@ -1,0 +1,9 @@
+package testNG.DataProvider;
+
+public class DataProvider {
+	@DataProvider(name = "SignInpage")
+	public Object[][] data() {
+		return new Object[][] { { "saifali900@gmail.com", "12344@g", "1234" } };
+	}
+
+}

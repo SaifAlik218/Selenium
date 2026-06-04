@@ -1,0 +1,13 @@
+package propertyFile;
+
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+
+public class GetProperties 
+{
+	public void data() throws Exception
+	{
+		FileInputStream fis = new FileInputStream("./configData.properties");
+	}
+
+}

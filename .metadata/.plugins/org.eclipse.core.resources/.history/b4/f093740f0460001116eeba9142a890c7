@@ -1,0 +1,37 @@
+package automationExercise;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.testng.annotations.Test;
+
+public class VerifyAddProductInCart extends VerifyAllProductPage {
+	
+	@Test
+	public void addProductToCart() {
+		try {
+			navigateToProductPage();
+			explicitWait.until(ExpectedConditions.urlToBe(productPageURL));
+		}
+
+		catch (Exception e) {
+			throw new RuntimeException("Failed while adding product to cart" + e);
+		}
+	}
+	public void product1()
+	{
+		WebElement product1 = explicitWait.until(ExpectedConditions
+				.visibilityOfElementLocated(By.xpath("//img[@src='/get_product_picture/1']")));
+		js.executeScript("arguments[0].scrollIntoView(false)", product1);
+		new Actions(driver).moveToElement(product1).perform();
+		explicitWait.until(ExpectedConditions.elementToBeClickable(By.xpath("(//a[text()='Add to cart'])[1]")));
+		explicitWait
+				.until(ExpectedConditions.elementToBeClickable(By.xpath("//button[text()='Continue Shopping']")))
+				.click();
+	}
+	@Override
+	@Test(enabled = false)
+	public void allProductPage() {	
+	}
+}

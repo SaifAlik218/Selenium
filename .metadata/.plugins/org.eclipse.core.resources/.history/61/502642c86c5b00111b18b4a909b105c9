@@ -1,0 +1,59 @@
+package data_driven_testing;
+
+import java.io.FileInputStream;
+import java.io.IOException;
+
+import org.apache.poi.xssf.usermodel.XSSFRow;
+import org.apache.poi.xssf.usermodel.XSSFSheet;
+import org.apache.poi.xssf.usermodel.XSSFWorkbook;
+
+public class ExcelUtllity 
+{
+	public FileInputStream fileInputStream;
+	public XSSFWorkbook book;
+	public String ExcelPath;
+	public XSSFSheet sheet; 
+	public XSSFRow row;
+
+	ExcelUtllity(String ExcelPath)
+	{
+		this.ExcelPath = ExcelPath;
+	}
+	
+	public void loadTestDataSheet(String ExcelPath, String sheetName)
+	{
+		fileInputStream = new FileInputStream(ExcelPath);
+		book = new XSSFWorkbook(fileInputStream);
+		sheet = book.getSheet(sheetName);
+	}
+	
+	public int getRowCount(String ExcelPath, String sheetName) throws Exception
+	{
+		fileInputStream = new FileInputStream(ExcelPath);
+		book = new XSSFWorkbook(fileInputStream);
+		sheet = book.getSheet(sheetName);
+		int rowCount = sheet.getLastRowNum();
+		tearDown();
+		return rowCount;	
+	}
+	public int getCellCount(String ExcelPath, String sheetName,int rowNum)throws Exception
+	{
+		fileInputStream = new FileInputStream(ExcelPath);
+		book = new XSSFWorkbook(fileInputStream);
+		sheet = book.getSheet(sheetName);
+		row = sheet.getRow(rowNum);
+		int cellCount = row.getLastCellNum();
+		tearDown();
+		return cellCount;
+	}
+	public void getCellData()
+	{
+		loadTestDataSheet();
+	}
+	public void tearDown() throws IOException
+	{
+		book.close();
+		fileInputStream.close();
+	}
+
+}

@@ -12,8 +12,7 @@ public class VerifyIsUserAbleToEnterDataIntoTextField {
 	public static String enterUserName_email_password(String userName, String email, String password)
 			throws InterruptedException {
 		boolean isAllFieldsFilled = false;
-		driver = PreCondition.openBrowser();
-		driver.get("https://demoapps.qspiders.com/ui?scenario=1");
+		driver = PreCondition.openBrowser("https://demoapps.qspiders.com/ui?scenario=1");
 		Thread.sleep(3000);
 		WebElement userNameTextFieldElement = driver.findElement(By.id("name"));
 		userNameTextFieldElement.clear();

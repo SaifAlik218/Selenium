@@ -1,37 +1,63 @@
 package automationExercise;
 
-import java.time.Duration;
+import java.util.Iterator;
+import java.util.List;
 
+import org.jspecify.annotations.NonNull;
+import org.jspecify.annotations.Nullable;
 import org.openqa.selenium.By;
-import org.openqa.selenium.JavascriptExecutor;
-import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.WebDriverWait;
-
-import locator.PreCondition;
+import org.testng.annotations.Test;
 
 public class VerifyAddProductInCart extends VerifyAllProductPage {
-	public static WebDriver addProductToCart() {
-		driver = PreCondition.openBrowser(URL);
-		js = (JavascriptExecutor) driver;
-		wait = new WebDriverWait(driver, Duration.ofSeconds(5));
+
+	@Test
+	public void addProductToCart() {
 		try {
-			VerifyAllProductPage.navigateToProductPage();
-			wait.until(ExpectedConditions.urlToBe(productPageURL));
-			VerifyAllProductPage.scrollToProduct1();
-			VerifyAllProductPage.clickProduct1();
-			dismissIfAlertIsPresent();
+			navigateToProductPage();
+			explicitWait.until(ExpectedConditions.urlToBe(productPageURL));
+			product1();
+			product2();
+			viewCart();
 		}
 
 		catch (Exception e) {
-			e.printStackTrace();
+			throw new RuntimeException("Failed while adding product to cart" + e);
 		}
-		return driver;
 	}
 
+	public void product1() {
+		WebElement product1 = explicitWait.until(
+				ExpectedConditions.visibilityOfElementLocated(By.xpath("(//div[@class='product-image-wrapper'])[1]")));
+		js.executeScript("arguments[0].scrollIntoView(true)", product1);
+		new Actions(driver).moveToElement(product1).perform();
+		explicitWait.until(ExpectedConditions.elementToBeClickable(By.xpath("(//a[text()='Add to cart'])[1]"))).click();
+		explicitWait.until(ExpectedConditions.elementToBeClickable(By.xpath("//button[text()='Continue Shopping']")))
+				.click();
+	}
 
-	public static void main(String[] args) {
-		addProductToCart();
+	public void product2() {
+		WebElement product2 = explicitWait.until(
+				ExpectedConditions.visibilityOfElementLocated(By.xpath("(//div[@class='product-image-wrapper'])[2]")));
+		new Actions(driver).moveToElement(product2).perform();
+		explicitWait.until(ExpectedConditions.elementToBeClickable(By.xpath("(//a[@data-product-id='2'])[1]"))).click();
+		explicitWait.until(ExpectedConditions.elementToBeClickable(By.xpath("//u[text()='View Cart']"))).click();
+	}
+
+	public void viewCart() {
+		List<WebElement> cartProducts = explicitWait
+				.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(By.xpath("//tbody/tr")));
+		for (WebElement product : cartProducts) 
+		{
+			String products = product.findElement(By.xpath(".//h4/a")).getText();
+			System.out.println(products);
+		}
+	}
+
+	@Override
+	@Test(enabled = false)
+	public void allProductPage() {
 	}
 }

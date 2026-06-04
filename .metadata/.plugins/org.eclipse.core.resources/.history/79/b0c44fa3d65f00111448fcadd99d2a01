@@ -1,0 +1,51 @@
+package automationExercise;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.testng.annotations.Test;
+
+import testNG.DataProvider.DataProviderUtils;
+
+
+public class VerifyUserIsAbleToEnterNameAndAdress extends VerifyUserIsAbleToSignIn {
+
+	protected static WebElement userNameField;
+	protected static WebElement emailAddressField;
+	static String className = VerifyUserIsAbleToEnterNameAndAdress.class.getSimpleName();
+	protected static String userName = "Saif";
+	@Test(dataProvider = "Signup_Page",dataProviderClass = DataProviderUtils.class)
+	public void enterUserAndEmailAddress() {
+		WebElement signUpText = driver.findElement(By.xpath("//h2[text()='New User Signup!']"));
+		try {
+				userNameField = explicitWait.until(
+						ExpectedConditions.visibilityOfElementLocated(By.xpath("//input[@placeholder='Name']")));
+				userNameField.sendKeys(userName);
+				emailAddressField = explicitWait.until(ExpectedConditions
+						.visibilityOfElementLocated(By.xpath("(//input[@placeholder='Email Address'])[2]")));
+				emailAddressField.sendKeys(createEmailAddress());
+				WebElement signUpButton = driver.findElement(By.xpath("//button[text()='Signup']"));
+				explicitWait.until(ExpectedConditions.elementToBeClickable(signUpButton));
+//				TakeScreenShot.sucessTakeScreenShot(driver, className);
+				signUpButton.click();
+				System.out.println("User details entered successfully");
+				WebElement accountInfoText = explicitWait.until(ExpectedConditions
+						.visibilityOfElementLocated(By.xpath("//b[text()='Enter Account Information']")));
+				if (accountInfoText.isDisplayed()) {
+					System.out.println("User successfully landed on sign up page");
+//					TakeScreenShot.sucessTakeScreenShot(driver, className);
+				} else {
+					System.out.println("User failed to land on sign up page");
+//					TakeScreenShot.failTakeScreenShot(driver, className);
+			}
+		} catch (Exception e) {
+			 throw new RuntimeException("Failed while entering signup details", e);
+		}
+	}
+	public static String createEmailAddress()
+	{
+		return "saif" + System.currentTimeMillis() + "@gmail.com";
+	
+	}
+
+}

@@ -1,0 +1,24 @@
+package data_driven_testing;
+
+import java.io.FileInputStream;
+
+import org.apache.poi.xssf.usermodel.XSSFWorkbook;
+
+public class ExcelUtllity 
+{
+	public FileInputStream fileInputStream;
+	public XSSFWorkbook book;
+	public String ExcelPath;
+	
+	ExcelUtllity(String ExcelPath)
+	{
+		this.ExcelPath = ExcelPath;
+	}
+	
+	public int getRowCount(String ExcelPath)
+	{
+		fileInputStream = new FileInputStream(null)
+	}
+	
+
+}

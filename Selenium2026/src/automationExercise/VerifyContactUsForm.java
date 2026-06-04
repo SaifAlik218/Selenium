@@ -10,31 +10,35 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
+import org.testng.annotations.Test;
 
+import automationExercise.DataProviderUtilsAutomationExercise.DataProviderUtils;
+import automationExercise.DataProviderUtilsAutomationExercise.SignupTestData;
 import locator.PreCondition;
 
-public class VerifyContactUsForm extends VerifyUserIsAbleToEnterDetails {
+public class VerifyContactUsForm extends BaseTest {
 	protected static String expectedText = "Success! Your details have been submitted successfully.";
+	protected static String contactUs_URL = "https://automationexercise.com/contact_us";
 
-	public static WebDriver contactUsForm() {
-		driver = PreCondition.openBrowser();
-		driver.get("https://automationexercise.com/contact_us");
-		wait = new WebDriverWait(driver, Duration.ofSeconds(5));
-		js = (JavascriptExecutor) driver;
+	@Test(dataProvider = "Signup_Page", dataProviderClass = DataProviderUtils.class)
+	public void contactUsForm(SignupTestData data) {
+		explicitWait.until(ExpectedConditions.urlToBe(contactUs_URL));
+		driver.navigate().to(contactUs_URL);
 		try {
-			WebElement nameTextField = wait.until(ExpectedConditions.elementToBeClickable(By.name("name")));
-			nameTextField.sendKeys(userName);
-			WebElement emailTextField = wait.until(ExpectedConditions.elementToBeClickable(By.name("email")));
+			WebElement nameTextField = explicitWait.until(ExpectedConditions.elementToBeClickable(By.name("name")));
+			nameTextField.sendKeys(data.userName);
+			WebElement emailTextField = explicitWait.until(ExpectedConditions.elementToBeClickable(By.name("email")));
 			emailTextField.sendKeys(createEmailAddress());
-			WebElement subjectTextField = wait.until(ExpectedConditions.elementToBeClickable(By.name("subject")));
+			WebElement subjectTextField = explicitWait
+					.until(ExpectedConditions.elementToBeClickable(By.name("subject")));
 			subjectTextField.sendKeys(getLorem());
-			WebElement messageTextField = wait.until(ExpectedConditions.elementToBeClickable(By.name("message")));
-			messageTextField.sendKeys(getLorem());
-			WebElement uploadFile = wait.until(ExpectedConditions.elementToBeClickable(By.name("upload_file")));
+			explicitWait
+					.until(ExpectedConditions.elementToBeClickable(By.name("message"))).sendKeys(getLorem());
+			WebElement uploadFile = explicitWait.until(ExpectedConditions.elementToBeClickable(By.name("upload_file")));
 			js.executeScript("arguments[0].scrollIntoView(false)", uploadFile);
 			uploadFile.sendKeys("/Users/testuser/Desktop/Screenshot 2026-05-17 at 6.23.56 PM.png");
-			wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//input[@type='submit']"))).click();
-			Alert alert = wait.until(ExpectedConditions.alertIsPresent());
+			explicitWait.until(ExpectedConditions.elementToBeClickable(By.xpath("//input[@type='submit']"))).click();
+			Alert alert = explicitWait.until(ExpectedConditions.alertIsPresent());
 			alert.accept();
 			WebElement successText = driver
 					.findElement(By.xpath("(//div[contains(text(),'Success! Your details have')])[1]"));
@@ -46,15 +50,10 @@ public class VerifyContactUsForm extends VerifyUserIsAbleToEnterDetails {
 		} catch (Exception e) {
 			System.out.println("No alert popup continuing....");
 		}
-		return driver;
 	}
 
 	public static String getLorem() {
 		return "Lorem ipsum dolor sit amet, consectetur adipiscing elit, "
 				+ "sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.";
-	}
-
-	public static void main(String[] args) {
-		contactUsForm();
 	}
 }

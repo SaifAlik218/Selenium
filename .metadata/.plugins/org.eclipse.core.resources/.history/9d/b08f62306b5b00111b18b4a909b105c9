@@ -1,0 +1,13 @@
+package data_driven_testing;
+
+import java.io.FileInputStream;
+
+import org.apache.poi.xssf.usermodel.XSSFWorkbook;
+
+public class ExcelUtllity 
+{
+	public FileInputStream fileInputStream;
+	public XSSFWorkbook book;
+	
+
+}

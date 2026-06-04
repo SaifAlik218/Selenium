@@ -1,0 +1,11 @@
+package propertyFile;
+
+public class PropertyStoreData 
+{
+	public void data()
+	{
+		GenericStoreProperty gsp = new GenericStoreProperty();
+		gsp.setData("email","saifali1223@xyz.com")''
+	}
+
+}

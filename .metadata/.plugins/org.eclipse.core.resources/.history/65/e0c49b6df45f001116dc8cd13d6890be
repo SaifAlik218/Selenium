@@ -1,0 +1,13 @@
+package automationExercise;
+
+import org.testng.annotations.Test;
+
+public class VerifySubscriptionHomePage extends VerifySearchProduct 
+{
+	@Test
+	public void subscriptionHomePage()
+	{
+		VerifySubscriptionHomePage verifySearchProduct = new VerifySearchProduct();
+		verifySearchProduct.scrollWebPage();
+	}
+}

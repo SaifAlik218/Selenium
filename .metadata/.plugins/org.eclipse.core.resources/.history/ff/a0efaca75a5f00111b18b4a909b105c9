@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  <groups>
+  <run>
+  <include name = "Smoke">
+  </include>
+  <include name = "Sanity">
+  </include>
+  <include name = "EndToEnd">
+  </include>
+  <exclude name = "Adhoc">
+  </exclude>
+  </run>
+  </groups>
+    <classes>
+      <class name="testNG.Grouping"/>
+      <class name="testNG.GroupingFacebook"/>
+      <class name="testNG.GroupingFlipkart"/>
+      <class name="testNG.GroupingQsp"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,22 @@
+package testNG;
+
+import org.testng.annotations.DataProvider;
+
+import data_driven_testing.ExcelUtility;
+
+public class DataProviderWIthExcel
+{
+	String excel_Path = "/Users/testuser/Desktop/Selenium/Selenium2026/src/data_driven_testing/utils/Dummy_DataDriven_TestData.xlsx";
+	@DataProvider(name = "ExcelData")
+    public Object[][] getData() throws Exception {
+        ExcelUtility excel = new ExcelUtility(excel_Path;
+        int rowCount  = excel.getRowCount(SHEET_NAME);
+        int cellCount = excel.getCellCount(SHEET_NAME, 0);
+        Object[][] data = new Object[rowCount][cellCount];
+        for (int i = 0; i < rowCount; i++) {
+            for (int j = 0; j < cellCount; j++) {
+                data[i][j] = excel.getCellData(SHEET_NAME, i, j);
+            }
+        }
+        return data;
+}

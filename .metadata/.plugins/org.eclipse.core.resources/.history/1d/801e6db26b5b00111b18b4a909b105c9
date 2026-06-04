@@ -1,0 +1,33 @@
+package data_driven_testing;
+
+import java.io.FileInputStream;
+import java.io.IOException;
+
+import org.apache.poi.xssf.usermodel.XSSFSheet;
+import org.apache.poi.xssf.usermodel.XSSFWorkbook;
+
+public class ExcelUtllity 
+{
+	public FileInputStream fileInputStream;
+	public XSSFWorkbook book;
+	public String ExcelPath;
+	public XSSFSheet sheet 
+	
+	ExcelUtllity(String ExcelPath)
+	{
+		this.ExcelPath = ExcelPath;
+	}
+	
+	public int getRowCount(String ExcelPath, String sgeetName) throws Exception
+	{
+		fileInputStream = new FileInputStream(ExcelPath);
+		book = new XSSFWorkbook(fileInputStream);
+		
+	}
+	public void tearDown() throws IOException
+	{
+		book.close();
+		fileInputStream.close();
+	}
+
+}

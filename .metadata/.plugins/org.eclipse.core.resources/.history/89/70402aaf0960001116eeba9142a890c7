@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="AutomationExerciseSuite">
+  <test name="Automation exercise">
+    <classes>
+      <class name="automationExercise.VerifyUserIsAbleToEnterNameAndAdress"/> 
+      <class name="automationExercise.VerifyUserIsAbleToEnterDetails"/>  
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+

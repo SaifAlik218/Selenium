@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-17">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/commons-io-2.11.0.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-api-4.23.1.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-chrome-driver-4.23.1.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-devtools-v127-4.23.1-sources.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-devtools-v127-4.23.1.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-edge-driver-4.23.1-sources.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-edge-driver-4.23.1.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-firefox-driver-4.23.1-sources.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-firefox-driver-4.23.1.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-http-4.23.1-sources.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-http-4.23.1.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-ie-driver-4.23.1-sources.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-ie-driver-4.23.1.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-java-4.23.1-sources.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-java-4.23.1.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-json-4.23.1-sources.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-json-4.23.1.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-manager-4.23.1-sources.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-manager-4.23.1.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-os-4.23.1-sources.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-os-4.23.1.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-remote-driver-4.23.1-sources.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-remote-driver-4.23.1.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-safari-driver-4.23.1-sources.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-safari-driver-4.23.1.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-support-4.23.1-sources.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-java-4/selenium-support-4.23.1.jar"/>
+	<classpathentry kind="lib" path="/Users/testuser/Downloads/selenium-server-4.19.1.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

@@ -1,0 +1,10 @@
+package propertyFile;
+
+public class PropertyStoreData 
+{
+	public void data()
+	{
+		GenericStoreProperty gsp = new GenericStoreProperty();
+	}
+
+}

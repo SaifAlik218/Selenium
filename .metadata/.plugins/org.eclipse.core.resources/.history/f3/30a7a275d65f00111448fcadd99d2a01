@@ -1,0 +1,15 @@
+package automationExercise.DataProviderUtilsAutomationExercise;
+
+import org.testng.annotations.Test;
+
+public class DataProviderUtils 
+{
+	@Test(dataProvider = "Signup_Page")
+	public Object[][] userame()
+	{
+		return new Object[][]
+				{
+			{"Saifalik"},
+				};
+	}
+}

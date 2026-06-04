@@ -1,0 +1,17 @@
+package automationExercise;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.BeforeMethod;
+
+public class BaseTest 
+{
+	protected static String URL = "https://automationexercise.com/";
+	protected static WebDriver driver;
+	@BeforeMethod
+	public void setupBrowser()
+	{
+		driver = new ChromeDriver();
+	}
+
+}

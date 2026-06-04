@@ -1,0 +1,16 @@
+package testNG;
+
+import data_driven_testing.ExcelUtility;
+
+public class DataProviderWIthExcel extends ExcelUtility
+{
+	String ExcelPath;
+	DataProviderWIthExcel(String ExcelPath) {
+		super();
+	}
+
+	public void getData()
+	{
+		ExcelUtility excelUtility = new ExcelUtility(ExcelPath);
+	}
+}

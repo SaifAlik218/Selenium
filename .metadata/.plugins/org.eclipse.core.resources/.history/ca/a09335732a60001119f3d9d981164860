@@ -1,0 +1,15 @@
+package propertyFile;
+
+import java.io.FileInputStream;
+import java.util.Properties;
+
+public class GenericGetProperty 
+{
+	public void getData(String key)throws Exception
+	{
+		FileInputStream fileInputStream = new FileInputStream("./configData.properties");
+		Properties property = new Properties();
+		String userName = property.getProperty(key);
+		System.out.println(userName);
+	}
+}

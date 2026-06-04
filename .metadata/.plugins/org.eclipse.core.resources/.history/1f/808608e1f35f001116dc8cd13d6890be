@@ -1,0 +1,10 @@
+package automationExercise;
+
+public class VerifySubscriptionHomePage extends BaseTest 
+{
+	public void subscriptionHomePage()
+	{
+		VerifySearchProduct verifySearchProduct = new VerifySearchProduct();
+		verifySearchProduct.scrollWebPage();
+	}
+}

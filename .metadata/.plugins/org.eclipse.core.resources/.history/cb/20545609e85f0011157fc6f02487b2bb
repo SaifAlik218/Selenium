@@ -1,0 +1,11 @@
+package automationExercise.DataProviderUtilsAutomationExercise;
+
+import org.testng.annotations.DataProvider;
+
+public class DataProviderUtils {
+	@DataProvider(name = "Signup_Page")
+	public Object[][] username() {
+		SignupTestData user = new SignupTestData( "Saifalik", "saif1234@1234", 8, "March", "2019", "Khan", "TestYantra",
+				"304 singapore drive", "Singapore", "Karnataka", "Bangalore", "560114", "8147100694" ), };
+	}
+}

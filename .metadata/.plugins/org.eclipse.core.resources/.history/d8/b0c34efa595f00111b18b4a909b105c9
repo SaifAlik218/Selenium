@@ -1,0 +1,13 @@
+package testNG;
+
+import org.openqa.selenium.By;
+
+public class GroupingFlipkart extends BaseTest
+{
+	public void searchProduct()
+	{
+		driver.get(Flipkart_URL);
+		alert.dismiss();
+		driver.findElement(By.name("q")).sendKeys("shoes");
+	}
+}
