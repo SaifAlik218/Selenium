@@ -1,34 +1,33 @@
 package automationExercise;
 
-import org.openqa.selenium.By;
-import org.openqa.selenium.WebElement;
-import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
 import automationExercise.DataProviderUtilsAutomationExercise.DataProviderUtils;
 import automationExercise.DataProviderUtilsAutomationExercise.SignupTestData;
+import automationExercisePOM.EnterNameAndAddressPage;
+import automationExercisePOM.SignupPage;
 
-public class VerifyUserIsAbleToEnterNameAndAdress extends VerifyUserIsAbleToSignIn {
+public class VerifyUserIsAbleToEnterNameAndAdress extends BaseTest {
 
 	static String className = VerifyUserIsAbleToEnterNameAndAdress.class.getSimpleName();
+	
+	@BeforeMethod
+	public void navigateToSignupPage()
+	{
+		SignupPage signup = new SignupPage(driver);
+		signup.clickSignUpLink();
+	}
 
 	@Test(dataProvider = "Signup_Page", dataProviderClass = DataProviderUtils.class)
 	public void enterUserAndEmailAddress(SignupTestData data) {
-		newUserSignup();
 		try {
-			explicitWait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//input[@placeholder='Name']")))
-					.sendKeys(data.userName);
-			explicitWait
-					.until(ExpectedConditions
-							.visibilityOfElementLocated(By.xpath("(//input[@placeholder='Email Address'])[2]")))
-					.sendKeys(createEmailAddress());
-			WebElement signUpButton = explicitWait
-					.until(ExpectedConditions.elementToBeClickable(By.xpath("//button[text()='Signup']")));
-//				TakeScreenShot.sucessTakeScreenShot(driver, className);
-			signUpButton.click();
+			EnterNameAndAddressPage nameAddressPage = new EnterNameAndAddressPage(driver);
+			nameAddressPage.userName(data.userName);
+			nameAddressPage.enterEmailAddress(createEmailAddress());
+			nameAddressPage.clickSignupButton();
 			System.out.println("User details entered successfully");
-			WebElement accountInfoText = explicitWait.until(
-					ExpectedConditions.visibilityOfElementLocated(By.xpath("//b[text()='Enter Account Information']")));
+			System.out.println("status of account info "+ nameAddressPage.isaccountInfoDisplayed());
 			System.out.println("User successfully landed on sign up page");
 //					TakeScreenShot.sucessTakeScreenShot(driver, className);
 		} catch (Exception e) {

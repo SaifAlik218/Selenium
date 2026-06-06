@@ -20,17 +20,17 @@ public class SignupTestData {
 			String zipCodeValue, String mobileNumber) {
 		this.userName = userName;
 		this.password = password;
-		this.password = dayIndex;
-		this.password = month;
-		this.password = year;
-		this.password = lastName;
-		this.password = companyDomainName;
-		this.password = address;
-		this.password = country;
-		this.password = stateName;
-		this.password = cityName;
-		this.password = zipCodeValue;
-		this.password = mobileNumber;
+		this.dayIndex = dayIndex;
+		this.month = month;
+		this.year = year;
+		this.lastName = lastName;
+		this.companyDomainName = companyDomainName;
+		this.address = address;
+		this.country = country;
+		this.stateName = stateName;
+		this.cityName = cityName;
+		this.zipCodeValue = zipCodeValue;
+		this.mobileNumber = mobileNumber;
 	}
 
 }

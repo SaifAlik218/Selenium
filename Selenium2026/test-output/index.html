@@ -103,7 +103,7 @@
                     <div class="method-list-content passed suite-Default_suite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="propertyFile.GetProperties" class="method navigator-link" hash-for-method="getData">getData</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Default_suite" title="automationExercise.VerifyUserIsAbleToSignIn" class="method navigator-link" hash-for-method="newUserSignup">newUserSignup</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Default_suite -->
@@ -121,14 +121,14 @@
           <div class="suite-Default_suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
-              <span class="class-name">propertyFile.GetProperties</span>
+              <span class="class-name">automationExercise.VerifyUserIsAbleToSignIn</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="getData">
-                  </a> <!-- getData -->
-                  <span class="method-name">getData</span>
+                  <a name="newUserSignup">
+                  </a> <!-- newUserSignup -->
+                  <span class="method-name">newUserSignup</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -136,7 +136,7 @@
         </div> <!-- panel Default_suite -->
         <div panel-name="test-xml-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">/private/var/folders/jr/lp34w0jd51d4_4f0tlyxflz00000gp/T/testng-eclipse-693095470/testng-customsuite.xml</span>
+            <span class="header-content">/private/var/folders/jr/lp34w0jd51d4_4f0tlyxflz00000gp/T/testng-eclipse--1132461931/testng-customsuite.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -145,7 +145,7 @@
 &lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;propertyFile.GetProperties&quot;/&gt;
+      &lt;class name=&quot;automationExercise.VerifyUserIsAbleToSignIn&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Default test --&gt;
 &lt;/suite&gt; &lt;!-- Default suite --&gt;
@@ -187,14 +187,14 @@ data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
 data.addRows(1);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'getData')
-data.setCell(0, 2, 'propertyFile.GetProperties')
-data.setCell(0, 3, 5);
+data.setCell(0, 1, 'newUserSignup')
+data.setCell(0, 2, 'automationExercise.VerifyUserIsAbleToSignIn')
+data.setCell(0, 3, 1896);
 window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 5 ms</span>
+              <span class="suite-total-time">Total running time: 1 seconds</span>
               <div id="times-div-Default_suite">
               </div> <!-- times-div-Default_suite -->
             </div> <!-- times-div -->
@@ -209,16 +209,9 @@ return data;
         </div> <!-- panel -->
         <div panel-name="ignored-methods-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">1 ignored method</span>
+            <span class="header-content">0 ignored methods</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
-            <div class="ignored-class-div">
-              <span class="ignored-class-name">propertyFile.GetProperties</span>
-              <div class="ignored-methods-div">
-                <span class="ignored-method-name">data</span>
-                <br/>
-              </div> <!-- ignored-methods-div -->
-            </div> <!-- ignored-class-div -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
         <div panel-name="chronological-Default_suite" class="panel">
@@ -227,11 +220,19 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">propertyFile.GetProperties</div> <!-- chronological-class-name -->
-              <div class="test-method">
-                <span class="method-name">getData</span>
+              <div class="chronological-class-name">automationExercise.VerifyUserIsAbleToSignIn</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setupBrowser</span>
                 <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">newUserSignup</span>
+                <span class="method-start">7278 ms</span>
               </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">9184 ms</span>
+              </div> <!-- configuration-class after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
       </div> <!-- main-panel-root -->

@@ -7,6 +7,8 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.testng.annotations.Test;
 
+import automationExercisePOM.SearchProduct;
+
 public class VerifySearchProduct extends VerifyAllProductPage {
 	protected static String productShirt = "Shirt";
 	protected static String productShirtURL = "https://automationexercise.com/products?search=shirt";
@@ -14,7 +16,8 @@ public class VerifySearchProduct extends VerifyAllProductPage {
 	protected int i = 1;
 	@Test
 	public void searchProduct() {
-		explicitWait.until(ExpectedConditions.visibilityOfElementLocated(automationExercise));
+		SearchProduct search = new SearchProduct(driver);
+		search.automationExerciseLogo();
 		driver.navigate().to(productPageURL);
 		searchProductBar();
 	}

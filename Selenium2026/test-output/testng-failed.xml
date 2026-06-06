@@ -3,11 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="testNG.DataProviderUtilityData">
+      <class name="automationExercise.VerifyUserIsAbleToEnterDetails">
         <methods>
-          <include name="demo"/>
+          <include name="setupBrowser"/>
+          <include name="enterUserDetails" invocation-numbers="0"/>
+          <include name="tearDown"/>
+          <include name="navigateToSignupPage"/>
         </methods>
-      </class> <!-- testNG.DataProviderUtilityData -->
+      </class> <!-- automationExercise.VerifyUserIsAbleToEnterDetails -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
