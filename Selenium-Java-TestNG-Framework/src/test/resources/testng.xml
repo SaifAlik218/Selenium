@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Automation Exercise">
+<!-- <groups>
+<run>
+<include name = "Smoke">
+</include>
+</run></groups> -->
+<listeners>
+<listener class-name="com.Selenium.AutomationExercise.Utility.ListenersUtils">
+</listener>
+</listeners>
+<test name = "ChromeTest">
+<parameter name = "browser" value = "Chrome"/>
+<classes>
+     <class name="com.Selenium.AutomationExercise.TestCases.VerifyUserIsAbleToSignIn"/>
+     <class name="com.Selenium.AutomationExercise.TestCases.VerifyUserIsAbleToEnterNameAndAdress"/>
+       <class name="com.Selenium.AutomationExercise.TestCases.VerifyUserIsAbleToEnterDetails"/>
+      <class name="com.Selenium.AutomationExercise.TestCases.VerifyContactUsForm"/>
+    <class name="com.Selenium.AutomationExercise.TestCases.VerifyTestCasePage"/>
+     <class name="com.Selenium.AutomationExercise.TestCases.VerifyAllProductPage"/>
+      <class name="com.Selenium.AutomationExercise.TestCases.VerifySearchProduct"/>
+        <class name="com.Selenium.AutomationExercise.TestCases.VerifySubscriptionHomePage"/>
+      <class name="com.Selenium.AutomationExercise.TestCases.VerifySubscriptionOnCartPage"/>
+      <class name="com.Selenium.AutomationExercise.TestCases.VerifyAddProductInCart"/>
+    </classes>
+</test>
+<test name = "SafariTest">
+<parameter name = "browser" value = "Safari"/>
+<classes>
+     <class name="com.Selenium.AutomationExercise.TestCases.VerifyUserIsAbleToSignIn"/>
+     <class name="com.Selenium.AutomationExercise.TestCases.VerifyUserIsAbleToEnterNameAndAdress"/>
+       <class name="com.Selenium.AutomationExercise.TestCases.VerifyUserIsAbleToEnterDetails"/>
+      <class name="com.Selenium.AutomationExercise.TestCases.VerifyContactUsForm"/>
+    <class name="com.Selenium.AutomationExercise.TestCases.VerifyTestCasePage"/>
+     <class name="com.Selenium.AutomationExercise.TestCases.VerifyAllProductPage"/>
+      <class name="com.Selenium.AutomationExercise.TestCases.VerifySearchProduct"/>
+        <class name="com.Selenium.AutomationExercise.TestCases.VerifySubscriptionHomePage"/>
+      <class name="com.Selenium.AutomationExercise.TestCases.VerifySubscriptionOnCartPage"/>
+      <class name="com.Selenium.AutomationExercise.TestCases.VerifyAddProductInCart"/>
+    </classes>
+</test>
+  <!-- <test name="Functional Test">
+    <classes>
+     <class name="com.Selenium.AutomationExercise.TestCases.VerifyUserIsAbleToSignIn"/>
+     <class name="com.Selenium.AutomationExercise.TestCases.VerifyUserIsAbleToEnterNameAndAdress"/>
+       <class name="com.Selenium.AutomationExercise.TestCases.VerifyUserIsAbleToEnterDetails"/>
+      <class name="com.Selenium.AutomationExercise.TestCases.VerifyContactUsForm"/>
+    <class name="com.Selenium.AutomationExercise.TestCases.VerifyTestCasePage"/>
+     <class name="com.Selenium.AutomationExercise.TestCases.VerifyAllProductPage"/>
+      <class name="com.Selenium.AutomationExercise.TestCases.VerifySearchProduct"/>
+        <class name="com.Selenium.AutomationExercise.TestCases.VerifySubscriptionHomePage"/>
+      <class name="com.Selenium.AutomationExercise.TestCases.VerifySubscriptionOnCartPage"/>
+      <class name="com.Selenium.AutomationExercise.TestCases.VerifyAddProductInCart"/>
+    </classes>
+  </test>  --><!-- Test -->
+</suite> <!-- Suite -->

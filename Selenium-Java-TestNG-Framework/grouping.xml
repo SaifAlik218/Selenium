@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite" thread-count="5" >
+<listeners>
+<listener class-name="com.Selenium.AutomationExercise.Utility.ListenersUtils">
+</listener>
+</listeners>
+ <test name="ChromeTest">
+<parameter name = "browser" value = "Chrome"/>
+    <classes>
+      <class name="com.Selenium.AutomationExercise.TestCases.VerifyUserIsAbleToSignIn"/>
+    </classes>
+  </test>
+    <test name="SafariTest">
+  <parameter name = "browser" value = "Safari"/>
+    <classes>
+      <class name="com.Selenium.AutomationExercise.TestCases.VerifyUserIsAbleToSignIn"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
