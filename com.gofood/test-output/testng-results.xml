@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-03T21:58:12 IST" name="Default suite" finished-at="2026-07-03T21:58:27 IST" duration-ms="15262">
+    <groups>
+    </groups>
+    <test started-at="2026-07-03T21:58:12 IST" name="Default test" finished-at="2026-07-03T21:58:27 IST" duration-ms="15262">
+      <class name="com.gofood.TestCases.SearchPlaceAndSelectRestroIncreaseProduct">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.gofood.TestCases.SearchPlaceAndSelectRestroIncreaseProduct@74f6c5d8]" started-at="2026-07-03T21:58:12 IST" name="setup" finished-at="2026-07-03T21:58:19 IST" duration-ms="7047" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initSoftAssert()[pri:0, instance:com.gofood.TestCases.SearchPlaceAndSelectRestroIncreaseProduct@74f6c5d8]" started-at="2026-07-03T21:58:19 IST" name="initSoftAssert" finished-at="2026-07-03T21:58:19 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initSoftAssert -->
+        <test-method signature="searchPlaceAndSelectRestro()[pri:1, instance:com.gofood.TestCases.SearchPlaceAndSelectRestroIncreaseProduct@74f6c5d8]" started-at="2026-07-03T21:58:19 IST" name="searchPlaceAndSelectRestro" finished-at="2026-07-03T21:58:23 IST" duration-ms="4112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchPlaceAndSelectRestro -->
+        <test-method is-config="true" signature="initSoftAssert()[pri:0, instance:com.gofood.TestCases.SearchPlaceAndSelectRestroIncreaseProduct@74f6c5d8]" started-at="2026-07-03T21:58:23 IST" name="initSoftAssert" finished-at="2026-07-03T21:58:23 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initSoftAssert -->
+        <test-method signature="addDish()[pri:2, instance:com.gofood.TestCases.SearchPlaceAndSelectRestroIncreaseProduct@74f6c5d8]" started-at="2026-07-03T21:58:23 IST" name="addDish" finished-at="2026-07-03T21:58:24 IST" duration-ms="1076" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addDish -->
+        <test-method signature="loginToAccount()[pri:3, instance:com.gofood.TestCases.SearchPlaceAndSelectRestroIncreaseProduct@74f6c5d8]" started-at="2026-07-03T21:58:24 IST" name="loginToAccount" finished-at="2026-07-03T21:58:27 IST" duration-ms="2915" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToAccount -->
+        <test-method is-config="true" signature="initSoftAssert()[pri:0, instance:com.gofood.TestCases.SearchPlaceAndSelectRestroIncreaseProduct@74f6c5d8]" started-at="2026-07-03T21:58:24 IST" name="initSoftAssert" finished-at="2026-07-03T21:58:24 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initSoftAssert -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.gofood.TestCases.SearchPlaceAndSelectRestroIncreaseProduct@74f6c5d8]" started-at="2026-07-03T21:58:27 IST" name="teardown" finished-at="2026-07-03T21:58:27 IST" duration-ms="90" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.gofood.TestCases.SearchPlaceAndSelectRestroIncreaseProduct -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
