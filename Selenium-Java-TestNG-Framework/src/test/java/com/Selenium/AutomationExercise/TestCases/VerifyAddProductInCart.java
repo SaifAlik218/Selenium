@@ -24,6 +24,7 @@ public class VerifyAddProductInCart extends BaseTest {
 			product1();
 			product2();
 			viewCart();
+			viewCart();
 		}
 
 		catch (Exception e) {
