@@ -18,7 +18,6 @@ public class ExcelUtils {
 
 	public static synchronized void updateData(String sheetName, int row, String key, int cellKey, String val,
 			int cellVal) {
-		String SHEET = getSheetPath();
 		try (FileInputStream fis = new FileInputStream(SHEET); XSSFWorkbook workbook = new XSSFWorkbook(fis)) {
 			XSSFSheet sheet = workbook.getSheet(sheetName);
 			if (sheet == null) {
