@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+<parameter name ="Browser" value="Chrome"/>
+  <test name="Chrome Test">
+    <classes>
+      <class name="com.practice.driverapp.Demo"/>
+    </classes>
+  </test> <!-- Test -->
+  <parameter name ="Browser" value="Safari"/>
+  <test name="Safari Test">
+    <classes>
+      <class name="com.practice.driverapp.Demo"/>
+    </classes>
+  </test> 
+</suite> <!-- Suite -->

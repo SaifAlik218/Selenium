@@ -64,7 +64,7 @@ public class ListenersUtils implements ITestListener {
 			                          .getAttribute("driver");
 
 			String screenshotPath =
-			        new ScreenShotUtils().failure(driver,
+			        ScreenShotUtils.failure(driver,
 			                                      result.getName());
 
 			test.addScreenCaptureFromPath(screenshotPath);

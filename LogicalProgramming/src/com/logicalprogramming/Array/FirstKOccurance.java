@@ -14,7 +14,7 @@ public class FirstKOccurance {
 			}
 		}
 		int[]temp=new int[max+1];
-		for(int ele:temp)
+		for(int ele:arr)
 		{
 			temp[ele]++;
 			if(temp[ele]==k)
